@@ -1,0 +1,16 @@
+{
+  "name": "souvick",
+  "version": "1.0.0",
+  "main": "index.js",
+  "bin": {
+    "wizard": "./index.js"
+  },
+  "scripts": {},
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cross-spawn": "^7.0.6",
+    "figlet": "^1.8.2",
+    "ora": "^5.4.1",
+    "prompts": "^2.4.2"
+  }
+}
